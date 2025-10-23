@@ -1,3 +1,3 @@
 Welcome to the smartsplit wiki!
 
-Production link:** https://kishorekannanapproom.github.io/smartsplit/**
+Production link:[click here](https://kishorekannanapproom.github.io/smartsplit/)
